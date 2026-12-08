@@ -1,15 +1,34 @@
 import React from 'react'
 import BookList from './components/BookList'
-// component : any js function rteiurns html 
-// component first character capital letter
+import Weblist from './components/Weblist'
+import Btn from './components/Btn'
+import Btndec from './components/Btndec'
+import Products from './components/Products'
+
+import { useState } from 'react'
+import { use } from 'react'
 
 const App = () => {
-  
+  const [counter,setcounter] = useState(0);
+        function handleIncrement(){
+          const c=counter+1;
+          setcounter(c);
+          console.log("counter:",c);
+      
+        }
+        function handleDecrement(){
+        const c=Math.max(0, counter - 1);
+        setcounter(c);
+        console.log("counter:",c);
+    
+      }
   return (
     <div>
       <h1>hello world</h1>
-      {/* mapping of the products  */}
-      <BookList/>
+      <h3>{counter}</h3>
+     <Btn onIncrement={handleIncrement} />
+      <Btndec onDecrement={handleDecrement} />
+      <Products/>
     </div>
   )
 }
