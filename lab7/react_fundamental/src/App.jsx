@@ -7,6 +7,7 @@ import Products from './components/Products'
 
 import { useState } from 'react'
 import { use } from 'react'
+import Products19 from './components/Products19'
 
 const App = () => {
   const [counter,setcounter] = useState(0);
@@ -24,11 +25,11 @@ const App = () => {
       }
   return (
     <div>
-      <h1>hello world</h1>
+      {/* <h1>hello world</h1>
       <h3>{counter}</h3>
      <Btn onIncrement={handleIncrement} />
-      <Btndec onDecrement={handleDecrement} />
-      <Products/>
+      <Btndec onDecrement={handleDecrement} /> */}
+      <Products19/>
     </div>
   )
 }
